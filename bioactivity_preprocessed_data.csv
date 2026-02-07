@@ -1,0 +1,5 @@
+molecule_chembl_id,canonical_smiles,standard_value,bioactivity_class
+CHEMBL5398256,N=C(N)NCCCC[C@H](N)C(=O)NCCCC[C@H](NC(=O)[C@@H](N)CS)C(=O)N[C@@H](CCN)C(=O)N1C2CCCCC2C[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O,43.0,active
+CHEMBL5421065,N=C(N)NCCCC[C@H](NC(=O)[C@@H](N)CS)C(=O)NCCCC[C@H](N)C(=O)N[C@@H](CCN)C(=O)N1C2CCCCC2C[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O,9.0,active
+CHEMBL5398256,N=C(N)NCCCC[C@H](N)C(=O)NCCCC[C@H](NC(=O)[C@@H](N)CS)C(=O)N[C@@H](CCN)C(=O)N1C2CCCCC2C[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O,475.34,active
+CHEMBL5421065,N=C(N)NCCCC[C@H](NC(=O)[C@@H](N)CS)C(=O)NCCCC[C@H](N)C(=O)N[C@@H](CCN)C(=O)N1C2CCCCC2C[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)O,9.333,active
